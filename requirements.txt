@@ -1,0 +1,13 @@
+flask
+ultralytics
+opencv-python
+Pillow
+shapely
+pandas
+openpyxl
+requests
+streamlit
+streamlit-drawable-canvas
+numpy
+moviepy
+imageio-ffmpeg

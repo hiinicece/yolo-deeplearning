@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Mengabaikan file script streamlit tertentu
+streamlit_app.py
+
+# Mengabaikan folder konfigurasi dan cache streamlit
+.streamlit/
